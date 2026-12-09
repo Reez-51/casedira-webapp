@@ -4,7 +4,7 @@ export default {
   theme: {
     extend: {
       colors: {
-        gold: { DEFAULT: '#e8a23a', light: '#f6c065', ink: '#2e1d03' },
+        gold: { DEFAULT: '#14532D', light: '#166534', ink: '#DCFCE7' },
         // These follow the light/dark variables in src/index.css
         surface: 'var(--surface)',
         page: 'var(--page)',

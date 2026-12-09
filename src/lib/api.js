@@ -28,7 +28,7 @@ async function request(path, { method = 'GET', json, headers = {} } = {}) {
 }
 
 const MOCK = {
-  summary: 'Start with Mwangi family: the registrar needs a certified survey map by Friday. Then call Grace Wanjiru, who has not been contacted for 30 days.',
+  summary: 'Urgent deadlines, missing documents and stalled cases have been detected.',
   cases: [
     { id: 'NM-101', client: 'Mwangi family', community: 'Kilifi', cat: 'Land', issue: 'Land title dispute', stage: 'Survey map requested', status: 'Needs action', tone: 'b', progress: 75,
       timeline: [{ t: 'Registrar asked for certified survey map', d: '2 hours ago' }, { t: 'Objection filed with land office', d: '28 Nov' }, { t: 'Case opened at community meeting', d: '12 Oct' }] },

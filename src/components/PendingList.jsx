@@ -3,7 +3,7 @@ import { initials } from '../lib/ui'
 export default function PendingList({ actions, cases, onOpen, onViewAll }) {
   return (
     <section className="px-1">
-      <h2 className="mb-3 flex items-center text-2xl font-bold">My pending follow-ups
+      <h2 className="mb-3 flex items-center text-2xl font-bold">upcoming actions
         <button onClick={onViewAll} className="ml-auto text-[15px] font-semibold text-gold">View all</button></h2>
       {actions.length === 0 && <div className="rounded-2xl border border-dashed border-line p-6 text-center text-mute">No pending follow-ups.</div>}
       {actions.map((a) => {

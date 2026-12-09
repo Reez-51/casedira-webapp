@@ -9,7 +9,7 @@ import Categories from './components/Categories'
 import CaseCard from './components/CaseCard'
 import CaseDrawer from './components/CaseDrawer'
 
-const USER = { name: 'Amina Okafor' } // replace with the signed-in user from your auth
+const USER = { name: 'ForgeGroup' } // replace with the signed-in user from your auth
 const RANK = { b: 0, w: 1 }
 const CACHE = 'namati_cache_v1'
 
@@ -106,7 +106,7 @@ export default function App() {
 
       <CaseDrawer key={openId} c={open} online={queue.online} queued={queue.items.filter((x) => x.caseId === openId)}
         onClose={() => setOpenId(null)} onDraft={draft} onSave={save} onRemove={queue.remove} />
-      <div role="status" className={`fixed bottom-5 left-1/2 z-30 -translate-x-1/2 rounded-xl bg-black px-4 py-2.5 text-gold-light transition-opacity ${toast ? 'opacity-100' : 'pointer-events-none opacity-0'}`}>{toast}</div>
+      <div role="status" className={`fixed bottom-5 left-1/2 z-30 -translate-x-1/2 rounded-xl bg-[#FBFAF8] px-4 py-2.5 text-gold-light transition-opacity ${toast ? 'opacity-100' : 'pointer-events-none opacity-0'}`}>{toast}</div>
     </div>
   )
 }

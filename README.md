@@ -1,4 +1,4 @@
-# Namati Casework (Vite + React + Tailwind CSS)
+# casedira (Vite + React + Tailwind CSS)
 
 Black and gold casework dashboard for community paralegals: triage hero, pending follow-ups, case categories, caseload cards, case panel with AI follow-up drafts, an offline queue and light and dark themes.
 
@@ -32,7 +32,7 @@ git init
 git add .
 git commit -m "Initial commit"
 git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/namati-casework.git
+git remote add origin https://github.com/YOUR-USERNAME/casedira-casework.git
 git push -u origin main
 ```
 Create the empty repository on github.com first.
